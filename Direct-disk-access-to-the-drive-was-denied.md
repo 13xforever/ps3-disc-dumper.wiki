@@ -1,4 +1,10 @@
-This is a common issue when you try to dump discs via a remote connection, such as RDP.
+# Check if you have other programs open
+
+Many programs require direct disc access, such as video and audio rippers, as well as device filters. Examples may include (but not limited to) MakeMKV, various SlySoft, Redfox, and DVDFab software, disc cloning and emulation software, etc.
+
+Usually only one program can have direct disc access at a time, so make sure you do not have anything else running in the background.
+
+# When you try to dump discs via a remote connection, such as RDP
 
 By default, Windows is configured to prevent direct access to any storage device, including your optical drive.
 
