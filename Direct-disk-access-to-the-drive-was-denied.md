@@ -17,6 +17,6 @@ To allow direct access to storage devices via remote connection, you need to cha
    * Or simply use Start menu to search for `gpedit.msc` or `Edit group policy`
 
 2. Using the object tree on the left side, navigate to `Computer Configuration` > `Administrative Templates` > `System` > `Removable Storage Access`
-3. Change `All removable storage: Allow direct access in remote sessions` policy to `Enabled`
+3. Change `All Removable Storage: Allow direct access in remote sessions` policy to `Enabled`
 
    ![Policy](https://github.com/13xforever/ps3-disc-dumper/assets/36445/3afe73d9-1078-43f6-8a91-687b5b59fc36)
