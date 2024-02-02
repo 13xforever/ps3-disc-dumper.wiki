@@ -26,3 +26,22 @@ To allow direct access to storage devices via remote connection, you need to cha
 3. Change `All Removable Storage: Allow direct access in remote sessions` policy to `Enabled`
 
    ![Policy](https://github.com/13xforever/ps3-disc-dumper/assets/36445/3afe73d9-1078-43f6-8a91-687b5b59fc36)
+
+# Linux-specific issues
+Some distributions deny direct device access, and you have to manually add your user account to appropriate group to get it
+1. Check permissions on `/dev/sr*` devices
+   ```plain
+   myuser@mypc:~$ ls -l /dev/sr*
+   brw-rw----+ 1 root cdrom 11, 0 Feb  2 21:54 /dev/sr0
+   ```
+   where `cdrom` group is assigned for optical media access
+2. Add your user to the appropriate group, then reboot (logging out may or may not be sufficient)
+   ```plain
+   myuser@mypc:~$ sudo usermod -a -G cdrom myuser
+   ```
+3. Check that your user is in fact present in the group
+   ```plain
+   myuser@mypc:~$ groups
+   myuser wheel cdrom
+   ```
+   
