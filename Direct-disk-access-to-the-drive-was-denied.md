@@ -8,7 +8,7 @@ Usually only one program can have direct disc access at a time, so make sure you
 
 By default, Windows is configured to prevent direct access to any storage device, including your optical drive.
 
-To allow direct access to storage devices via remote connection, you need to change the appropriate Group Policy Object (GPO):
+To allow direct access to storage devices via remote connection, you need to change [the appropriate Group Policy Object](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-removablestorage#removable_remote_allow_access) (GPO):
 1. Open Local Group Policy Editor:
    * Open Run dialog window using <kbd>Win</kbd>+<kbd>R</kbd> (or <kbd>Win</kbd>+<kbd>X</kbd>/right-click on Start button in Task Bar, then `Run`), then type `gpedit.msc`
 
